@@ -89,3 +89,73 @@ t = (1,2,3,4)
 t += (5, 6)
 
 print(t)
+
+class Solution(object):
+    def twoSum(self, nums, target):
+        """
+        :type nums: List[int]
+        :type target: int
+        :rtype: List[int]
+        """
+        for i in range(len(nums)):
+            for j in range(i + 1, len(nums)):
+                if nums[i] + nums[j] == target:
+                    return [i, j]
+
+
+if __name__ == "__main__":
+    solver = Solution()
+    print(solver.twoSum([2, 7, 11, 15], 9))  # Output: [0, 1]
+    print(solver.twoSum([3, 2, 4], 6))       # Output: [1, 2]
+
+a = {1 : "a", 2 : "b", 3 : "c", 4 : "d" }
+a = set((a))
+
+print(a.value())
+nums1 = [1,3]
+nums2 = [2]
+i = nums1+nums2
+j = len(i)
+a = 0.000000
+float(a)
+for k in range(j):
+    a += i[k]
+
+print(len(str(a)))
+
+name = "John"
+age = 23
+print("%s is %d years old." % (name, age))
+
+print("{} is {} years old.".format(name, age))
+
+y=filter(lambda x: x > 5, [3, 4, 5, 6, 7])
+print(set(y))
+
+def add(x, y):
+    print("x is %s, y is %s" %(x, y))
+    return x + y
+add(5, 6)           #x is 5, y is 6
+print(add(5, 6))    # => x is 5, y is 6 
+                    # 11
+
+def add_with_return(a, b):
+    return a + b
+
+def add_with_print(a, b):
+    print(a + b)
+
+x = add_with_return(2, 3)  # x is 5
+y = add_with_print(2, 3)   # Prints 5 on screen, but y is None
+
+print("x:", x)  # Output: x: 5
+print("y:", y)  # Output: y: None
+
+a = 10
+b = 20
+
+a = a ^ b
+b = a ^ b
+a = a ^ b
+
+print(a, b)  # Output: 20 10
